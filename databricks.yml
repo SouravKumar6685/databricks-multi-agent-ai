@@ -1,0 +1,8 @@
+bundle:
+  name: my_agent_project
+  version: 0.0.1
+
+targets:
+  dev:
+    mode: development
+    default: true

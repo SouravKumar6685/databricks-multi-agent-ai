@@ -1,0 +1,5 @@
+mlflow==2.21.0
+pandas>=2.0
+numpy
+scikit-learn
+# Note: Add your preferred agent framework here later (e.g., openai-agents, langchain)
